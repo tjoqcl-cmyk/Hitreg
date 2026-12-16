@@ -1,0 +1,18 @@
+[
+  {
+    "modid": "hitregpriority",
+    "name": "HitReg Priority",
+    "description": "Client-side outbound packet flush helper for attack packets. Does not change reach, hitboxes, or server-side hit validation.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateJSON": "",
+    "authorList": [
+      "OpenCode"
+    ],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
